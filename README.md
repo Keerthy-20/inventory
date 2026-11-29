@@ -10,5 +10,8 @@ A simple C program to manage product inventory from the console.
 - Holds up to 5 products
 
 ## How to run
+```
 gcc main.c -o inventory
 ./inventory
+```
+
